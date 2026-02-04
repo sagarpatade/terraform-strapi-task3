@@ -72,4 +72,4 @@ Bash
 
 terraform destroy -auto-approve
 📹 Demo Video
-[Link](https://www.loom.com/share/57783ada67ce49088cac988df0c6206d)
+https://www.loom.com/share/57783ada67ce49088cac988df0c6206d
